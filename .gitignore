@@ -1,0 +1,10 @@
+# Model checkpoints
+*.pt
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# System files
+.DS_Store

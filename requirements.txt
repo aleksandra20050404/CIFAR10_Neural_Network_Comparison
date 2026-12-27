@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+pandas
+pyarrow
+huggingface_hub
+fsspec
+pillow
+matplotlib
+seaborn
+scikit-learn
+notebook
